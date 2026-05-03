@@ -19,7 +19,7 @@ This project analyzes Adidas sales data using Power BI to identify trends, perfo
 - Data Visualization
 
 ## Preview
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## Full Report
 [Download Dashboard (PDF)](Adidas%20Sales%20Performance%20Dashboard.pdf)
